@@ -1,0 +1,351 @@
+{
+  "all": [
+    {
+      "id": "1",
+      "title": "Full-Stack Web Development",
+      "instructor": "Dr. Angela Yu",
+      "duration": "45hrs",
+      "rating": 4.9,
+      "level": "Beginner",
+      "description": "Master the MERN stack from scratch with hands-on projects.",
+      "details": "This course provides a complete roadmap to becoming a full-stack web developer using the MERN stack (MongoDB, Express, React, Node.js). You will build multiple real-world projects, understand REST APIs, authentication, and deployment strategies.",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=600",
+      "category": "Development"
+    },
+    {
+      "id": "2",
+      "title": "Advanced JavaScript Mastery",
+      "instructor": "Jane Smith",
+      "duration": "15hrs",
+      "rating": 4.7,
+      "level": "Intermediate",
+      "description": "Deep dive into modern JavaScript concepts, closures, and async patterns.",
+      "details": "A deep dive into advanced JavaScript concepts including closures, prototypes, event loop, asynchronous programming, promises, and modern ES6+ features. Ideal for developers looking to strengthen core JS fundamentals.",
+      "image": "https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?auto=format&fit=crop&q=80&w=600",
+      "category": "Development"
+    },
+    {
+      "id": "3",
+      "title": "UI/UX Design Essentials",
+      "instructor": "Gary Simon",
+      "duration": "20hrs",
+      "rating": 4.8,
+      "level": "Beginner",
+      "description": "Learn Figma and the core principles of modern interface design.",
+      "details": "Learn the fundamentals of UI/UX design, including wireframing, prototyping, user research, and usability principles. You will use Figma to create modern, user-friendly interfaces.",
+      "image": "https://imgs.search.brave.com/w1N3TiVyWpvanVOrdEfk8h7E469zy7BW9KDZyPwP5wE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/dmVjdGV1cnMtbGli/cmUvYXJyaWVyZS1w/bGFuLXVpLXV4LWNv/dWxldXItZGVncmFk/ZWVfNzk2MDMtMTky/NC5qcGc_c2VtdD1h/aXNfaW5jb21pbmcm/dz03NDAmcT04MA",
+      "category": "Design"
+    },
+    {
+      "id": "4",
+      "title": "Python for Data Science",
+      "instructor": "Jose Portilla",
+      "duration": "30hrs",
+      "rating": 4.6,
+      "level": "Intermediate",
+      "description": "Analyze big data using NumPy, Pandas, and Matplotlib.",
+      "details": "Master data analysis using Python. This course covers NumPy, Pandas, data visualization with Matplotlib, and working with real-world datasets to extract meaningful insights.",
+      "image": "https://realpython.com/cdn-cgi/image/width=960,format=auto/https://files.realpython.com/media/Python-Basics-Video-Course_Watermarked.5710cce31aa9.jpg",
+      "category": "Data Science"
+    },
+    {
+      "id": "5",
+      "title": "Next.js 15 Deep Dive",
+      "instructor": "Maximilian Schwarzmüller",
+      "duration": "12hrs",
+      "rating": 4.9,
+      "level": "Advanced",
+      "description": "Build high-performance apps using Server Components and Turbopack.",
+      "details": "An advanced course focused on building high-performance web applications using Next.js 15. Learn about server components, routing, data fetching strategies, and optimization techniques.",
+      "image": "https://imgs.search.brave.com/lkB30F6ObDCeYXkObNJjo_XU9LDxSnUX9h5jql5bWv4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9kM2Yx/aXlmeHh6OGkxZS5j/bG91ZGZyb250Lm5l/dC9jb3Vyc2VzL2Nv/dXJzZV9pbWFnZS8z/NjZlNjViMTNlYTAu/anBn",
+      "category": "Development"
+    },
+    {
+      "id": "6",
+      "title": "Digital Marketing Strategy",
+      "instructor": "Sarah Jenkins",
+      "duration": "10hrs",
+      "rating": 4.5,
+      "level": "Beginner",
+      "description": "Master SEO, SEM, and social media marketing trends.",
+      "details": "Understand the fundamentals of digital marketing, including SEO, search engine marketing, content strategy, and social media campaigns. Learn how to grow online presence effectively.",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600",
+      "category": "Marketing"
+    },
+    {
+      "id": "7",
+      "title": "Laravel 11 for Beginners",
+      "instructor": "Jeffrey Way",
+      "duration": "18hrs",
+      "rating": 4.8,
+      "level": "Beginner",
+      "description": "The elegant PHP framework for web artisans.",
+      "details": "A beginner-friendly introduction to Laravel 11. Learn MVC architecture, routing, authentication, and how to build secure and scalable web applications using PHP.",
+      "image": "https://cdn01.alison-static.net/courses/6620/alison_courseware_intro_6620.jpg",
+      "category": "Development"
+    },
+    {
+      "id": "8",
+      "title": "Cybersecurity Fundamentals",
+      "instructor": "Nathan House",
+      "duration": "25hrs",
+      "rating": 4.7,
+      "level": "Beginner",
+      "description": "Protect networks and systems from digital attacks.",
+      "details": "Explore the basics of cybersecurity, including network security, encryption, ethical hacking, and best practices to protect systems from cyber threats.",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=600",
+      "category": "IT & Software"
+    },
+    {
+      "id": "9",
+      "title": "Tailwind CSS Mastery",
+      "instructor": "Adam Wathan",
+      "duration": "8hrs",
+      "rating": 4.9,
+      "level": "Intermediate",
+      "description": "Rapidly build modern websites without ever leaving your HTML.",
+      "details": "Learn how to build modern UI quickly using Tailwind CSS. This course covers utility-first design, responsive layouts, and building clean, maintainable interfaces.",
+      "image": "https://images.unsplash.com/photo-1587620962725-abab7fe55159?auto=format&fit=crop&q=80&w=600",
+      "category": "Design"
+    }
+  ],
+  "popular-courses": [
+    {
+      "id": "1",
+      "title": "Full-Stack Web Development",
+      "instructor": "Dr. Angela Yu",
+      "duration": "45hrs",
+      "rating": 4.9,
+      "level": "Beginner",
+      "description": "Master the MERN stack from scratch with hands-on projects.",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=600",
+      "category": "Development"
+    },
+    {
+      "id": "5",
+      "title": "Next.js 15 Deep Dive",
+      "instructor": "Maximilian Schwarzmüller",
+      "duration": "12hrs",
+      "rating": 4.9,
+      "level": "Advanced",
+      "description": "Build high-performance apps using Server Components and Turbopack.",
+      "image": "https://imgs.search.brave.com/lkB30F6ObDCeYXkObNJjo_XU9LDxSnUX9h5jql5bWv4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9kM2Yx/aXlmeHh6OGkxZS5j/bG91ZGZyb250Lm5l/dC9jb3Vyc2VzL2Nv/dXJzZV9pbWFnZS8z/NjZlNjViMTNlYTAu/anBn",
+      "category": "Development"
+    },
+    {
+      "id": "9",
+      "title": "Tailwind CSS Mastery",
+      "instructor": "Adam Wathan",
+      "duration": "8hrs",
+      "rating": 4.9,
+      "level": "Intermediate",
+      "description": "Rapidly build modern websites without ever leaving your HTML.",
+      "image": "https://images.unsplash.com/photo-1587620962725-abab7fe55159?auto=format&fit=crop&q=80&w=600",
+      "category": "Design"
+    }
+  ],
+  "popular-mentors": [
+    {
+      "id": "inst_1",
+      "name": "Dr. Angela Yu",
+      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400",
+      "qualification": "Lead Instructor at App Brewery & Senior Software Developer",
+      "top_course": "Full-Stack Web Development"
+    },
+    {
+      "id": "inst_2",
+      "name": "Maximilian Schwarzmüller",
+      "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=400",
+      "qualification": "Professional Web Developer and Top-Rated Online Educator",
+      "top_course": "Next.js 15 Deep Dive"
+    },
+    {
+      "id": "inst_3",
+      "name": "Adam Wathan",
+      "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=400",
+      "qualification": "Creator of Tailwind CSS & Full-Stack Engineer",
+      "top_course": "Tailwind CSS Mastery"
+    },
+    {
+      "id": "inst_4",
+      "name": "Sarah Drasner",
+      "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=400",
+      "qualification": "Director of Engineering at Google & Vue.js Core Team Member",
+      "top_course": "Advanced Frontend Architecture"
+    }
+  ],
+  "student-reviews": [
+    {
+      "id": "rev_1",
+      "name": "Arif Ahmed",
+      "role": "Frontend Developer",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200",
+      "feedback": "Skill Sphere changed my life. The Next.js 15 course helped me land my first remote job at a US-based startup within three months!"
+    },
+    {
+      "id": "rev_2",
+      "name": "Priya Das",
+      "role": "UI/UX Designer",
+      "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200",
+      "feedback": "The mentorship was incredible. I finally understand the 'why' behind design principles, not just the 'how'. Highly recommended!"
+    },
+    {
+      "id": "rev_3",
+      "name": "Sami Abdullah",
+      "role": "Computer Science Student",
+      "image": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&q=80&w=200",
+      "feedback": "Learning the MERN stack through the hands-on projects here gave me the confidence I needed for my final university defense."
+    },
+    {
+      "id": "rev_4",
+      "name": "Tanvir Hossain",
+      "role": "Backend Intern",
+      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=200",
+      "feedback": "The Laravel tutorials are gold. The way the instructors explain modular architecture helped me refactor my entire portfolio project."
+    },
+    {
+      "id": "rev_5",
+      "name": "Meherun Nesa",
+      "role": "Marketing Specialist",
+      "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=200",
+      "feedback": "Finally, a platform that teaches marketing with a technical edge. The SEO modules were practical and very easy to follow."
+    },
+    {
+      "id": "rev_6",
+      "name": "Rahul Sharma",
+      "role": "Data Analyst",
+      "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=200",
+      "feedback": "The Python for Data Science course is intense but worth it. The real-world datasets provided made a huge difference in my learning."
+    },
+    {
+      "id": "rev_7",
+      "name": "Laila Islam",
+      "role": "Graphic Designer",
+      "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=200",
+      "feedback": "Tailwind CSS mastery was a game changer for me. I can now prototype designs directly in code much faster than before."
+    },
+    {
+      "id": "rev_8",
+      "name": "Zayan Khan",
+      "role": "Full-Stack Learner",
+      "image": "https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&q=80&w=200",
+      "feedback": "The direct access to mentors like Adam Wathan is something you just don't find elsewhere. Best investment in my education so far."
+    },
+    {
+      "id": "rev_9",
+      "name": "Anika Tahsin",
+      "role": "Software Engineering Student",
+      "image": "https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&q=80&w=200",
+      "feedback": "The project management and UML modeling sections really helped me organize my team's workflow for our semester project."
+    }
+  ],
+  "development": [
+    {
+      "id": "1",
+      "title": "Full-Stack Web Development",
+      "instructor": "Dr. Angela Yu",
+      "duration": "45hrs",
+      "rating": 4.9,
+      "level": "Beginner",
+      "description": "Master the MERN stack from scratch with hands-on projects.",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=600",
+      "category": "Development"
+    },
+    {
+      "id": "2",
+      "title": "Advanced JavaScript Mastery",
+      "instructor": "Jane Smith",
+      "duration": "15hrs",
+      "rating": 4.7,
+      "level": "Intermediate",
+      "description": "Deep dive into modern JavaScript concepts, closures, and async patterns.",
+      "image": "https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?auto=format&fit=crop&q=80&w=600",
+      "category": "Development"
+    },
+    {
+      "id": "5",
+      "title": "Next.js 15 Deep Dive",
+      "instructor": "Maximilian Schwarzmüller",
+      "duration": "12hrs",
+      "rating": 4.9,
+      "level": "Advanced",
+      "description": "Build high-performance apps using Server Components and Turbopack.",
+      "image": "https://imgs.search.brave.com/lkB30F6ObDCeYXkObNJjo_XU9LDxSnUX9h5jql5bWv4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9kM2Yx/aXlmeHh6OGkxZS5j/bG91ZGZyb250Lm5l/dC9jb3Vyc2VzL2Nv/dXJzZV9pbWFnZS8z/NjZlNjViMTNlYTAu/anBn",
+      "category": "Development"
+    },
+    {
+      "id": "7",
+      "title": "Laravel 11 for Beginners",
+      "instructor": "Jeffrey Way",
+      "duration": "18hrs",
+      "rating": 4.8,
+      "level": "Beginner",
+      "description": "The elegant PHP framework for web artisans.",
+      "image": "https://cdn01.alison-static.net/courses/6620/alison_courseware_intro_6620.jpg",
+      "category": "Development"
+    }
+  ],
+  "design": [
+    {
+      "id": "3",
+      "title": "UI/UX Design Essentials",
+      "instructor": "Gary Simon",
+      "duration": "20hrs",
+      "rating": 4.8,
+      "level": "Beginner",
+      "description": "Learn Figma and the core principles of modern interface design.",
+      "image": "https://imgs.search.brave.com/w1N3TiVyWpvanVOrdEfk8h7E469zy7BW9KDZyPwP5wE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/dmVjdGV1cnMtbGli/cmUvYXJyaWVyZS1w/bGFuLXVpLXV4LWNv/dWxldXItZGVncmFk/ZWVfNzk2MDMtMTky/NC5qcGc_c2VtdD1h/aXNfaW5jb21pbmcm/dz03NDAmcT04MA",
+      "category": "Design"
+    },
+    {
+      "id": "9",
+      "title": "Tailwind CSS Mastery",
+      "instructor": "Adam Wathan",
+      "duration": "8hrs",
+      "rating": 4.9,
+      "level": "Intermediate",
+      "description": "Rapidly build modern websites without ever leaving your HTML.",
+      "image": "https://images.unsplash.com/photo-1587620962725-abab7fe55159?auto=format&fit=crop&q=80&w=600",
+      "category": "Design"
+    }
+  ],
+  "dataScience": [
+    {
+      "id": "4",
+      "title": "Python for Data Science",
+      "instructor": "Jose Portilla",
+      "duration": "30hrs",
+      "rating": 4.6,
+      "level": "Intermediate",
+      "description": "Analyze big data using NumPy, Pandas, and Matplotlib.",
+      "image": "https://realpython.com/cdn-cgi/image/width=960,format=auto/https://files.realpython.com/media/Python-Basics-Video-Course_Watermarked.5710cce31aa9.jpg",
+      "category": "Data Science"
+    }
+  ],
+  "marketing": [
+    {
+      "id": "6",
+      "title": "Digital Marketing Strategy",
+      "instructor": "Sarah Jenkins",
+      "duration": "10hrs",
+      "rating": 4.5,
+      "level": "Beginner",
+      "description": "Master SEO, SEM, and social media marketing trends.",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600",
+      "category": "Marketing"
+    }
+  ],
+  "itAndSoftware": [
+    {
+      "id": "8",
+      "title": "Cybersecurity Fundamentals",
+      "instructor": "Nathan House",
+      "duration": "25hrs",
+      "rating": 4.7,
+      "level": "Beginner",
+      "description": "Protect networks and systems from digital attacks.",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=600",
+      "category": "It"
+    }
+  ]
+}
